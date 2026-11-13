@@ -1,0 +1,25 @@
+# dependencies
+*/node_modules
+
+# Compiled source
+# src/*.css
+# src/*.css.map
+
+# images
+*.jpg
+*.jpeg
+*.png
+
+# data
+**/data/
+
+# Earlier version
+*/old
+*/depreciated_package.json
+*.zip
+*.txt
+
+# misc
+secret.txt
+*/config.env
+*/package-lock.json
