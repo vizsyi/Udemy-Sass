@@ -2,8 +2,8 @@
 */node_modules
 
 # Compiled source
-# src/*.css
-# src/*.css.map
+*/css/*.css
+*/css/*.css.map
 
 # images
 *.jpg
