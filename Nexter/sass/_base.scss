@@ -10,7 +10,11 @@
 
 html {
     box-sizing: border-box;
-    font-size: 62.5%; //1rem = 10px
+    font-size: 62.5%; //10px/16px -> 1rem = 10px
+
+    @media only screen and (max-width: $bp-largest) {
+        font-size: 50%;
+    }
 }
 
 body {
@@ -29,6 +33,19 @@ body {
         [center-st] repeat(8, [col-st] minmax(min-content, 14rem) [col-end])
         [center-end]
         minmax(6rem, 1fr) [full-end];
+
+    @media only screen and (max-width: $bp-large) {
+        grid-template-rows: 6rem 80vh min-content 40vw repeat(3, min-content);
+        grid-template-columns:
+            [full-st] minmax(6rem, 1fr)
+            [center-st] repeat(8, [col-st] minmax(min-content, 14rem) [col-end])
+            [center-end]
+            minmax(6rem, 1fr) [full-end];
+    }
+
+    @media only screen and (max-width: $bp-medium) {
+        grid-template-rows: 6rem calc(100vh - 6rem);
+    }
 
     /*     & > * {
         padding: 40px;

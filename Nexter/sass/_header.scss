@@ -21,6 +21,10 @@
     grid-row-gap: 1.5rem;
     justify-content: center;
 
+    @media only screen and (max-width: $bp-medium) {
+        grid-column: full-st / full-end;
+    }
+
     &__logo {
         height: 3rem;
         justify-self: center;
@@ -49,6 +53,7 @@
         grid-template-columns: repeat(4, 1fr);
         grid-gap: 3rem;
         justify-items: center;
+        align-items: center;
 
         img {
             max-height: 2.5rem;
