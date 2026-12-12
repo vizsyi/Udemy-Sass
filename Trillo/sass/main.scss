@@ -1,2 +1,8 @@
 @use "base/root-variables";
 @use "base/base";
+
+@use "layout/container";
+@use "layout/header";
+@use "layout/sidebar";
+
+@use "pages/hotel-view";
