@@ -15,7 +15,26 @@
     </head>
     <body>
         <div class="container">
-            <header class="header">Header</header>
+            <header class="header">
+                <img src="img/logo.png" alt="trillo logo" class="logo" />
+
+                <form action="#" class="search">
+                    <input
+                        type="text"
+                        class="search__input"
+                        placeholder="Search hotels"
+                    />
+                    <button class="search__button">
+                        <svg>
+                            <use
+                                xlink:href="img/sprite.svg#icon-magnifying-glass"
+                            ></use>
+                        </svg>
+                    </button>
+                </form>
+
+                <nav class="user-nav"></nav>
+            </header>
             <div class="content">
                 <nav class="sidebar">Navigation</nav>
                 <main class="hotel-view">Hotel Page</main>
