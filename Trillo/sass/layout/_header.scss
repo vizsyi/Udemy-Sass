@@ -1,3 +1,5 @@
+@use "../abstract/variables" as var;
+
 .header {
     height: 7rem;
     font-size: 1.4rem;
@@ -7,6 +9,12 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    @media only screen and (max-width: var.$bp-smallest) {
+        height: 12rem;
+        flex-wrap: wrap;
+        align-content: space-evenly;
+    }
 
     .logo {
         height: 3.25rem;

@@ -1,3 +1,5 @@
+@use "../abstract/variables" as *;
+
 .hotel-view {
     flex: 1;
 
@@ -26,6 +28,11 @@
             text-transform: uppercase;
             letter-spacing: 1px;
             padding: 1.5rem 3rem;
+
+            @media only screen and (max-width: $bp-small) {
+                font-size: 1.8rem;
+                padding: 1.25rem 2rem;
+            }
         }
 
         &__stars {
@@ -55,15 +62,27 @@
             align-items: center;
             justify-content: center;
 
+            @media only screen and (max-width: $bp-small) {
+                padding: 0 1rem;
+            }
+
             &-average {
                 font-size: 2.25rem;
                 font-weight: 300;
                 margin-bottom: -0.3rem;
+
+                @media only screen and (max-width: $bp-small) {
+                    font-size: 1.8rem;
+                }
             }
 
             &-count {
                 font-size: 0.8rem;
                 text-transform: uppercase;
+
+                @media only screen and (max-width: $bp-small) {
+                    font-size: 0.6rem;
+                }
             }
         }
 
@@ -82,12 +101,30 @@
     padding: 4.5rem;
     background-color: var(--color-grey-light-1);
 
+    @media only screen and (max-width: $bp-medium) {
+        padding: 3rem;
+    }
+
+    @media only screen and (max-width: $bp-small) {
+        flex-direction: column;
+    }
+
     .description {
         padding: 3rem;
         flex: 0 0 60%;
         margin-right: 4.5rem;
         background-color: #fff;
         box-shadow: var(--shadow-light);
+
+        @media only screen and (max-width: $bp-medium) {
+            padding: 2rem;
+            margin-right: 3rem;
+        }
+
+        @media only screen and (max-width: $bp-small) {
+            margin-right: 0;
+            margin-bottom: 3rem;
+        }
 
         .paragraph:not(:last-of-type) {
             margin-bottom: 2rem;
@@ -135,9 +172,12 @@
             align-items: center;
 
             &__count {
+                //margin-right: auto;
             }
 
             &__friends {
+                display: flex;
+
                 img {
                     box-sizing: content-box;
                     width: 4rem;
@@ -146,7 +186,7 @@
                     border: 3px solid #fff;
 
                     &:not(:last-child) {
-                        margin-right: -1.5rem;
+                        margin-right: -1.8rem;
                     }
                 }
             }
@@ -175,6 +215,11 @@
         box-shadow: var(--shadow-light);
         padding: 3rem;
         margin-bottom: 3.5rem;
+
+        @media only screen and (max-width: $bp-medium) {
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
 
         &::before {
             content: "\201C";
